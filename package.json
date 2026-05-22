@@ -1,0 +1,15 @@
+{
+  "name": "google-marketing-mcp",
+  "version": "2.0.0",
+  "description": "MCP server for Google Analytics 4 and Google Search Console (service account auth) + Google Ads (OAuth2)",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "google-ads-api": "^23.0.0",
+    "googleapis": "^140.0.1"
+  }
+}
